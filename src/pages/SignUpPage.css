@@ -1,0 +1,13 @@
+.signup-page .auth-decoration {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  clip-path: polygon(0 0, 75% 0, 100% 100%, 0 100%);
+}
+
+.signup-card {
+  max-width: 440px;
+}
+
